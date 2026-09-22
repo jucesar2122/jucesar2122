@@ -17,7 +17,7 @@
 | :--- | :--- | :--- | :--- |
 | **Urban Routes** | E2E, UI, Funcional | Casos de Prueba, Reportes de Defectos, Framework Selenium + POM | [Ver Proyecto](https://github.com/jucesar2122) |
 | **Urban Grocers** | API REST, Backend | Colección de Postman, Validaciones JSON, Pruebas de Integración | [Ver Proyecto](https://github.com/jucesar2122) |
-| **Urban Lunch** | Base de Datos & SQL | Consultas avanzadas (JOINS, GROUP BY), Auditoría backend en PostgreSQL | [Ver Proyecto](https://github.com/jucesar2122) |
+| **Urban Lunch** | Pruebas Funcionales, Mobile QA | Lista de comprobación, Matriz de Pruebas, Reporte de Defectos | [Ver Casos de Prueba](https://docs.google.com/spreadsheets/d/1ZVVMztCfTx49e4TU4DbyILVwAWj0m3eZ/edit?usp=sharing) |
 
 ---
 
