@@ -2,62 +2,70 @@
 
 ## Sobre mí 👋
 
-¡Hola! Soy **Julio**, QA Engineer enfocado en la **Automatización de Pruebas (QA Automation)**. Me especializo en garantizar la calidad, usabilidad y estabilidad del software aplicando un pensamiento analítico, diseño de pruebas riguroso y automatización eficiente.
+¡Hola! Soy **Julio**, QA Engineer enfocado en la **Automatización de Pruebas (QA Automation)** y aseguramiento integral de la calidad de software. Me especializo en garantizar la estabilidad, usabilidad y confiabilidad de aplicaciones web, móviles y APIs aplicando pensamiento analítico, diseño de pruebas riguroso, arquitecturas escalables (POM / BDD) y flujos potenciados con IA.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/julio-delamar-7aa79120a)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:juliodelamarl@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](TU_ENLACE_DE_LINKEDIN)
+[![Gmail](https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:juliodelamar@gmail.com)
 
-✉️ **Contacto directo:** [juliodelamarl@gmail.com](mailto:juliodelamarl@gmail.com)
+✉️ **Contacto directo:** [juliodelamar@gmail.com](mailto:juliodelamar@gmail.com)
 
 ---
 
 ## 🚀 Empieza aquí (Navegación del Portafolio)
 
-### 📌 Proyectos Anteriores
-| Proyecto | Tipo de Pruebas | Artefactos destacados / Tecnologías | Enlace al repositorio |
-| :--- | :--- | :--- | :--- |
-| **Urban Routes** | E2E, UI, Funcional | Casos de Prueba, Reportes de Defectos, Framework Selenium + POM | [Ver Proyecto](https://github.com/jucesar2122) |
-| **Urban Grocers** | API REST, Backend | Colección de Postman, Validaciones JSON, Pruebas de Integración | [Ver Proyecto](https://github.com/jucesar2122) |
-| **Urban Lunch** | Pruebas Funcionales, Mobile QA | Lista de comprobación, Matriz de Pruebas, Reporte de Defectos | [Ver Casos de Prueba](https://github.com/jucesar2122) |
-
----
-
 ### ⭐ Nuevos Proyectos y Automatizaciones Avanzadas
+
 | Proyecto | Tipo de Pruebas | Artefactos destacados / Tecnologías | Enlace al repositorio |
 | :--- | :--- | :--- | :--- |
-| **PetStore Automation** | Automatización E2E Web (BDD) | Java 21, Selenium WebDriver, Cucumber, JUnit 5, Gradle, POM (46 escenarios) | [Ver Proyecto](https://github.com/jucesar2122/PetStoreAutomation) |
-| **Urban Scooter — API** | Automatización API REST & CI/CD | Python, Pytest, Requests, GitHub Actions (CI), Reportes de Bugs en Jira (`TOPSF-5` a `TOPSF-10`) | [Ver Proyecto](https://github.com/jucesar2122/Urban-Scooter) |
-| **Urban Scooter — Web** | QA Funcional & UI/UX Web | Análisis de Requisitos, Clases de Equivalencia (EP), Valores Límite (BVA), Tablas de Decisión, DevTools | [Ver Proyecto](https://github.com/jucesar2122/Urban-Scooter-Web-QA) |
-| **Urban Scooter — Mobile** | Pruebas Funcionales Mobile (Android) | Android 13 (Google Pixel 6), App Repartidor, Notificaciones Push, Resiliencia de Red, Bug Jira (`TOPSF-19`) | [Ver Proyecto](https://github.com/jucesar2122/Urban-Scooter-Mobile-QA) |
+| **PetStore Automation (Playwright)** | Automatización E2E Web Moderna | Playwright (v1.49), TypeScript (5.0), Page Object Model (POM), Auto-esperas nativas, Selectores semánticos, Shift-Left | [Ver Proyecto](TU_ENLACE_REPO_PLAYWRIGHT) |
+| **PetStore Automation (BDD)** | Automatización E2E Web (BDD) | Java 21, Selenium WebDriver, Cucumber, JUnit 5, Gradle, POM (46 escenarios Gherkin) | [Ver Proyecto](TU_ENLACE_REPO_JAVA) |
+| **Urban Scooter — API** | Automatización API REST & CI/CD | Python, Pytest, Requests, GitHub Actions (CI), Reportes de Bugs en Jira (`TOPSF-5` a `TOPSF-10`) | [Ver Proyecto](TU_ENLACE_REPO_SCOOTER_API) |
+| **Urban Scooter — Web** | QA Funcional & UI/UX Web | Análisis de Requisitos, Clases de Equivalencia (EP), Valores Límite (BVA), Tablas de Decisión, DevTools | [Ver Proyecto](TU_ENLACE_REPO_SCOOTER_WEB) |
+| **Urban Scooter — Mobile** | Pruebas Funcionales Mobile (Android) | Android 13 (Google Pixel 6), App Repartidor, Notificaciones Push, Resiliencia de Red, Bug Jira (`TOPSF-19`) | [Ver Proyecto](TU_ENLACE_REPO_SCOOTER_MOBILE) |
 | **SauceDemo E2E Suite** | Automatización Web Moderna | Playwright, TypeScript / JavaScript, Multi-Browser (Chromium/Firefox/WebKit), Trace Viewer | *(Próximamente)* |
+
+### 📌 Proyectos Anteriores
+
+| Proyecto | Tipo de Pruebas | Artefactos destacados / Tecnologías | Enlace al repositorio |
+| :--- | :--- | :--- | :--- |
+| **Urban Routes** | E2E, UI, Funcional | Casos de Prueba, Reportes de Defectos, Framework Selenium + Pytest + POM | [Ver Proyecto](TU_ENLACE_URBAN_ROUTES) |
+| **Urban Grocers** | API REST, Backend | Colección de Postman, Automatización Python + Requests, Validaciones JSON | [Ver Proyecto](TU_ENLACE_URBAN_GROCERS) |
+| **Urban Lunch** | Pruebas Funcionales, Mobile QA | Lista de comprobación, Matriz de Pruebas, Reporte de Defectos | [Ver Casos de Prueba](TU_ENLACE_URBAN_LUNCH) |
 
 ---
 
 ## Habilidades técnicas 💻
 
 ### Pruebas de Software & Metodologías
-* **Tipos de Pruebas:** Funcionales, Regresión, Humo (Smoke), UAT, API REST, E2E.
-* **Diseño de Pruebas:** Casos de Prueba, Planes de Prueba, Matrices de Cobertura y Reportes de Defectos.
-* **Metodologías & Marcos:** Scrum / Ágil, SDLC / STLC, Fundamentos ISTQB.
+* **Tipos de Pruebas:** Funcionales, Regresión, Humo (Smoke), UAT, API REST, E2E y Mobile (Android).
+* **Diseño de Pruebas:** Casos de Prueba, Planes de Prueba, Matrices de Trazabilidad/Cobertura, Partición de Equivalencia (EP), Valores Límite (BVA) y Reportes de Defectos.
+* **Metodologías & Marcos:** Scrum / Ágil, SDLC / STLC, Shift-Left Testing, BDD (Gherkin) y Fundamentos ISTQB (CTFL v4.0).
 
 ### Automatización & Desarrollo
-* **Lenguaje Principal:** Python.
-* **Herramientas de Automatización:** Selenium WebDriver, Pytest (con patrón Page Object Model - POM).
+* **Lenguajes:** TypeScript, JavaScript, Python y Java (JDK 21).
+* **Frameworks & Librerías:** Playwright, Selenium WebDriver, Cucumber, Pytest, JUnit 5, Requests (patrón Page Object Model - POM).
 * **Bases de Datos & SQL:** Consultas estructuradas para validación e integridad de datos en PostgreSQL.
+* **CI/CD & Integración:** GitHub Actions, Gradle, ejecución headless y reportes automatizados.
 
 ---
 
 ## Herramientas 🛠️
 
-* **Gestión & Bugs:** Jira, Confluence, GitHub Issues.
+* **Gestión & Bugs:** Jira, Confluence, Trello, Notion, GitHub Issues.
 * **Pruebas de API:** Postman, Swagger, JSON.
-* **Control de Versiones & Entorno:** Git, GitHub, PyCharm, VS Code.
-* **Otras Herramientas:** Chrome DevTools, Figma.
+* **Control de Versiones & IDEs:** Git, GitHub, VS Code, IntelliJ IDEA, PyCharm.
+* **IA Aplicada a QA:** Flujos agénticos (*Human-in-the-Loop*), diseño y validación de *skills* de QA (SQAF), generación y refinamiento de casos de prueba.
+* **Otras Herramientas:** Chrome DevTools, Figma, Linux/Bash CLI.
 
 ---
 
 ## Habilidades blandas 🤝
 
-* **Atención al detalle y precisión** (foco en casos borde y de límite).
-* **Comunicación clara y asertiva** al documentar hallazgos y defectos.
-* **Pensamiento analítico y priorización** basada en riesgo.
+* **Atención al detalle y precisión** (foco en casos borde, valores límite y discrepancias de UI).
+* **Comunicación clara y asertiva** al documentar hallazgos, evidencias y reportes de defectos.
+* **Pensamiento analítico y priorización** basada en riesgo e impacto al negocio.
+* **Aprendizaje continuo y adaptabilidad** para incorporar nuevas arquitecturas y herramientas de automatización.
+
+---
+
+📫 *Disponible para oportunidades remotas como **QA Engineer / QA Automation Junior**. Si deseas conversar sobre algún proyecto o posición, escríbeme a [juliodelamar@gmail.com](mailto:juliodelamar@gmail.com) o contáctame por LinkedIn.*
