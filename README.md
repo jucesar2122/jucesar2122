@@ -13,11 +13,23 @@
 
 ## 🚀 Empieza aquí (Navegación del Portafolio)
 
-| Proyecto | Tipo de Pruebas | Artefactos destacados | Enlace al repositorio |
+### 📌 Proyectos Anteriores
+| Proyecto | Tipo de Pruebas | Artefactos destacados / Tecnologías | Enlace al repositorio |
 | :--- | :--- | :--- | :--- |
 | **Urban Routes** | E2E, UI, Funcional | Casos de Prueba, Reportes de Defectos, Framework Selenium + POM | [Ver Proyecto](https://github.com/jucesar2122) |
 | **Urban Grocers** | API REST, Backend | Colección de Postman, Validaciones JSON, Pruebas de Integración | [Ver Proyecto](https://github.com/jucesar2122) |
-| **Urban Lunch** | Pruebas Funcionales, Mobile QA | Lista de comprobación, Matriz de Pruebas, Reporte de Defectos | [Ver Casos de Prueba](https://docs.google.com/spreadsheets/d/1ZVVMztCfTx49e4TU4DbyILVwAWj0m3eZ/edit?usp=sharing) |
+| **Urban Lunch** | Pruebas Funcionales, Mobile QA | Lista de comprobación, Matriz de Pruebas, Reporte de Defectos | [Ver Casos de Prueba](https://github.com/jucesar2122) |
+
+---
+
+### ⭐ Nuevos Proyectos y Automatizaciones Avanzadas
+| Proyecto | Tipo de Pruebas | Artefactos destacados / Tecnologías | Enlace al repositorio |
+| :--- | :--- | :--- | :--- |
+| **PetStore Automation** | Automatización E2E Web (BDD) | Java 21, Selenium WebDriver, Cucumber, JUnit 5, Gradle, POM (46 escenarios) | [Ver Proyecto](https://github.com/jucesar2122/PetStoreAutomation) |
+| **Urban Scooter — API** | Automatización API REST & CI/CD | Python, Pytest, Requests, GitHub Actions (CI), Reportes de Bugs en Jira (`TOPSF-5` a `TOPSF-10`) | [Ver Proyecto](https://github.com/jucesar2122/Urban-Scooter) |
+| **Urban Scooter — Web** | QA Funcional & UI/UX Web | Análisis de Requisitos, Clases de Equivalencia (EP), Valores Límite (BVA), Tablas de Decisión, DevTools | [Ver Proyecto](https://github.com/jucesar2122/Urban-Scooter-Web-QA) |
+| **Urban Scooter — Mobile** | Pruebas Funcionales Mobile (Android) | Android 13 (Google Pixel 6), App Repartidor, Notificaciones Push, Resiliencia de Red, Bug Jira (`TOPSF-19`) | [Ver Proyecto](https://github.com/jucesar2122/Urban-Scooter-Mobile-QA) |
+| **SauceDemo E2E Suite** | Automatización Web Moderna | Playwright, TypeScript / JavaScript, Multi-Browser (Chromium/Firefox/WebKit), Trace Viewer | *(Próximamente)* |
 
 ---
 
