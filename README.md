@@ -23,7 +23,7 @@
 | **Urban Scooter — Web** | QA Funcional & UI/UX Web | Análisis de Requisitos, Clases de Equivalencia (EP), Valores Límite (BVA), Tablas de Decisión, DevTools | [Ver Proyecto](https://github.com/jucesar2122/Urban-Scooter-Web-QA) |
 | **Urban Scooter — Mobile** | Pruebas Funcionales Mobile (Android) | Android 13 (Google Pixel 6), App Repartidor, Notificaciones Push, Resiliencia de Red, Bug Jira (`TOPSF-19`) | [Ver Proyecto](https://github.com/jucesar2122/Urban-Scooter-Mobile-QA) |
 | **SauceDemo — Ciclo de QA completo (00–09)** | QA Funcional & Proceso de Testing Integral | 10/10 etapas PASS, análisis, planificación, QA gates, trazabilidad RF→CP→ESC, reporte y retrospectiva — Framework agnóstico + certificación SQAF | [Ver Proyecto](https://github.com/jucesar2122/SauceDemo-) |
-| **Framework Agnóstico de QA** | Framework de Proceso & Certificación de Calidad | 10 skills certificadas con SQAF (0 ERROR/CRITICAL, 2 rondas), 10 QA gates, arquitectura agnóstica, piloto 00–09 cerrado (10/10 etapas, +400 checks) | [Ver Proyecto](https://github.com/jucesar2122/Framework-agnostico-qa) |
+| **Framework Agnóstico de QA** | Framework de Proceso & Certificación de Calidad | 10 skills certificadas con SQAF (0 ERROR/CRITICAL, 2 rondas), 10 QA gates, capa agéntica (orquestador + 10 sub-agentes con contratos y permisos), piloto 00–09 cerrado (10/10 etapas, +400 checks) | [Ver Proyecto](https://github.com/jucesar2122/Framework-agnostico-qa) |
 | **SauceDemo E2E Suite (Playwright)** | Automatización Web Moderna | Playwright 1.66, TypeScript, Multi-Browser (Chromium/Firefox/WebKit), 15/15 PASS, Trace Viewer + evidencia del ciclo de QA | [Ver Proyecto](https://github.com/jucesar2122/SauceDemo-) |
 
 ### 📌 Proyectos Anteriores
