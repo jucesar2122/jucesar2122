@@ -22,7 +22,7 @@
 | **Urban Scooter — API** | Automatización API REST & CI/CD | Python, Pytest, Requests, GitHub Actions (CI), Reportes de Bugs en Jira (`TOPSF-5` a `TOPSF-10`) | [Ver Proyecto](https://github.com/jucesar2122/Urban-Scooter) |
 | **Urban Scooter — Web** | QA Funcional & UI/UX Web | Análisis de Requisitos, Clases de Equivalencia (EP), Valores Límite (BVA), Tablas de Decisión, DevTools | [Ver Proyecto](https://github.com/jucesar2122/Urban-Scooter-Web-QA) |
 | **Urban Scooter — Mobile** | Pruebas Funcionales Mobile (Android) | Android 13 (Google Pixel 6), App Repartidor, Notificaciones Push, Resiliencia de Red, Bug Jira (`TOPSF-19`) | [Ver Proyecto](https://github.com/jucesar2122/Urban-Scooter-Mobile-QA) |
-| **SauceDemo E2E Suite** | Automatización Web Moderna | Playwright, TypeScript / JavaScript, Multi-Browser (Chromium/Firefox/WebKit), Trace Viewer | *(Próximamente)* |
+| **SauceDemo E2E Suite** | Automatización Web Moderna | Playwright, TypeScript / JavaScript, Multi-Browser (Chromium/Firefox/WebKit), Trace Viewer | [Ver Proyecto](https://github.com/jucesar2122/SauceDemo-) |
 
 ### 📌 Proyectos Anteriores
 
