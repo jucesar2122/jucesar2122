@@ -17,6 +17,7 @@
 
 | Proyecto | Tipo de Pruebas | Artefactos destacados / Tecnologías | Enlace al repositorio |
 | :--- | :--- | :--- | :--- |
+| **Framework Agnóstico Agéntico de QA (Evaluación 21/12)** | Arquitectura Agéntica & Gobernanza QA | `qa-diseno`, `qa-implementacion`, `qa-reporte`, política `No declarado`, conflicto de oráculos, *gates* HITL, validación `jsonschema` | [Ver Proyecto](https://github.com/jucesar2122/Framework-Agn-stico-Ag-ntico-de-QA) |
 | **PetStore Automation (Playwright)** | Automatización E2E Web Moderna | Playwright (v1.49), TypeScript (5.0), Page Object Model (POM), Auto-esperas nativas, Selectores semánticos, Shift-Left | [Ver Proyecto](https://github.com/jucesar2122/PetStoreAutomation) |
 | **PetStore Automation (BDD)** | Automatización E2E Web (BDD) | Java 21, Selenium WebDriver, Cucumber, JUnit 5, Gradle, POM (46 escenarios) | [Ver Proyecto](https://github.com/jucesar2122/PetStoreAutomation) |
 | **Urban Scooter — API** | Automatización API REST & CI/CD | Python, Pytest, Requests, GitHub Actions (CI), Reportes de Bugs en Jira (`TOPSF-5` a `TOPSF-10`) | [Ver Proyecto](https://github.com/jucesar2122/Urban-Scooter) |
